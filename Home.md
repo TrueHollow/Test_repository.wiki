@@ -5,5 +5,6 @@ Welcome to the Test_repository wiki!
 Строка_3
 
 ```
-Блок кода
+#include <iostream.h>
+int main();
 ```
