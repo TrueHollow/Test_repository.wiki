@@ -4,7 +4,7 @@ Welcome to the Test_repository wiki!
 Строка_2
 Строка_3
 
-```
+```C++
 #include <iostream.h>
 int main();
 ```
